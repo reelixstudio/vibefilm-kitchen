@@ -1,6 +1,7 @@
 # Recipe 03 · Everyone turns green eventually (remake, contest entry)
 
-**Watch the film:** not on YouTube. It was submitted to a Higgsfield contest.
+**Watch the film:** https://www.youtube.com/watch?v=ZSzgxhcAKJk (the full film plays first, then how it was made)
+**Skip to how it was made:** https://www.youtube.com/watch?v=ZSzgxhcAKJk&t=88s
 **Prompts, images and clips:** not linked for now. The keeper prompts are in [prompts.md](prompts.md).
 
 ![Thumbnail](images/thumbnail.jpg)

@@ -17,9 +17,8 @@ First try a free Higgsfield tool (the balance check). If it answers, tick 0.1 an
 3. No, not yet
 
 - **No** → they sign up at Higgsfield. Danney's referral link: https://higgsfield.ai/?fpr=nguyen61 . Say plainly that it's a referral link and that higgsfield.ai works just as well. Then go to "connect".
-- **Connect** → walk them through adding the Higgsfield connector (MCP) to their app, one step at a time:
-  - Claude: Settings → Connectors → add Higgsfield → sign in.
-  - ChatGPT or Codex: their connector / MCP settings → add Higgsfield → sign in.
+- **Connect** → open `SETUP.md` (root of the kitchen) and walk them through the part for their app, one step at a time. The connector needs a paid Higgsfield plan; say so before they start.
+  - Only the Claude app route has been checked on a real connect. For the others, tell them it's not yet checked.
   - If a screen doesn't match, ask them what they see. Don't guess menu names.
 - The learner signs in themselves. Never ask for a password or code in chat.
 

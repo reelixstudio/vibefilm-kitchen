@@ -1,6 +1,6 @@
 # Recipe 01 · Sleigh spill (remake)
 
-**Watch the film:** not on YouTube yet. *(The first YouTube upload went out silent and was taken down. The version with music is on other platforms.)*
+**Watch the film:** https://www.youtube.com/shorts/Wwg4RMTx0NM
 **Prompts, images and clips:** the Higgsfield project isn't published yet. The keeper prompts are in [prompts.md](prompts.md).
 
 ![Thumbnail](images/thumbnail.jpg)

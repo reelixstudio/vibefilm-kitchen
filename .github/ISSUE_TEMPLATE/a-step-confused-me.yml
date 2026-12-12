@@ -1,0 +1,48 @@
+name: A step confused me
+description: A question, a price or an instruction didn't make sense.
+title: "[step] "
+labels: ["confusing-step"]
+body:
+  - type: dropdown
+    id: step
+    attributes:
+      label: Which step?
+      options:
+        - 00 Start (account, film type, budget)
+        - 01 Gather
+        - 02 Build
+        - 03 Shoot
+        - 04 Edit
+        - 05 Publish
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: checkpoint
+    attributes:
+      label: Checkpoint number, if you know it
+      placeholder: "e.g. 2.4"
+  - type: textarea
+    id: what
+    attributes:
+      label: What confused you?
+      description: Paste the question or line it showed you, if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+  - type: dropdown
+    id: app
+    attributes:
+      label: Which AI app?
+      options:
+        - Claude Code
+        - Claude app
+        - ChatGPT
+        - Codex
+        - Other
+  - type: markdown
+    attributes:
+      value: "Please leave out your email, credit balance, keys and anything private."

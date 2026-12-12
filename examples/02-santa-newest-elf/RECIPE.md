@@ -1,6 +1,6 @@
 # Recipe 02 · Santa's helper (remake)
 
-**Watch the film:** not on YouTube yet.
+**Watch the film:** https://www.youtube.com/shorts/F3zQ_Wv95IE
 **Prompts, images and clips:** the Higgsfield project isn't published yet. The keeper prompts are in [prompts.md](prompts.md).
 
 ![Thumbnail](images/thumbnail.jpg)

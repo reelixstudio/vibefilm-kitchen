@@ -6,6 +6,26 @@ The kitchen is a set of folders an AI reads to guide you. It asks you one questi
 
 It comes from five films made live at **VibeFilm**, a weekly Saturday session run by Danney Trieu: three remakes of reels, one prompt battle, and one original animated film. Every rule in here cost credits to learn.
 
+## Your first 10 minutes
+1. **Get the kitchen** (2 min):
+   ```bash
+   git clone https://github.com/reelixstudio/vibefilm-kitchen.git
+   ```
+   No git? Use **Code → Download ZIP** on this page and unzip it.
+2. **Add the command** (1 min). For Claude Code:
+   ```bash
+   mkdir -p ~/.claude/skills && cp -R vibefilm-kitchen/skill/vibefilm ~/.claude/skills/
+   ```
+3. **Connect Higgsfield** (5 min): follow [SETUP.md](SETUP.md) for your app.
+4. **Start** (2 min): open the `vibefilm-kitchen` folder in Claude Code and type `/vibefilm`. It checks your Higgsfield connection, then asks what you're making:
+   - a remake of a reel you like
+   - your own film
+   - a prompt battle
+
+   Pick one. Next comes your budget. Nothing costs credits until you say yes to a price.
+
+Using ChatGPT or another AI app? Skip step 2. Open `starter-prompt.md`, copy it and paste it into a new chat.
+
 ## What you can make
 - **A remake:** your own version of a reel you love.
 - **An original film:** your own idea.
@@ -18,15 +38,12 @@ It comes from five films made live at **VibeFilm**, a weekly Saturday session ru
 You'll sit down three times: **Design** (free), **Picks** (a few credits), **Review** (most of your budget).
 
 ## Start
-**Claude Code or the Claude app (with files):**
-1. Download or clone this folder.
-2. Copy `skill/vibefilm/` into your skills folder (for Claude Code: `~/.claude/skills/vibefilm/`).
-3. Open the folder and type `/vibefilm`.
+**Claude Code or the Claude app (with files):** see "Your first 10 minutes" above, and [SETUP.md](SETUP.md) for connecting Higgsfield.
 
 **ChatGPT, Gemini or any other AI:** open `starter-prompt.md`, copy it, and paste it into a new chat. Keep your progress file and paste it back in when you return.
 
 ## What you need
-- A **Higgsfield** account, connected to your AI app (step 00 walks you through it).
+- A **Higgsfield** account on a paid plan, connected to your AI app ([SETUP.md](SETUP.md); step 00 walks you through it).
 - Credits. You set the budget in step 00. As a guide: about 150 for a short film, 300 for a 30–45 s film, under 20 for a prompt battle.
 - An editor for the cut (CapCut, Premiere, DaVinci or similar).
 
@@ -37,6 +54,7 @@ Step 00 suggests signing up for Higgsfield through **Danney's referral link** (`
 | Folder | What's in it |
 |---|---|
 | `CLAUDE.md`, `CONTEXT.md` | the AI's front door: which step, which file |
+| `SETUP.md` | install the kitchen and connect Higgsfield, per app |
 | `00_start/` … `05_publish/` | one card per step: questions, inputs, price, "done when" |
 | `_shared/` | the rules, spending, models and prices, the three film types |
 | `_templates/project/` | your film's progress file and look-back |
@@ -50,7 +68,7 @@ Step 00 suggests signing up for Higgsfield through **Danney's referral link** (`
 - Your films stay in `my-films/`, which is ignored by git.
 
 ## Help improve it
-Found a better way? See `CONTRIBUTING.md`.
+Found a better way? See `CONTRIBUTING.md`. Got stuck on a step, or learned something making your film? Open an issue; there's a short form for each.
 
 ## Licence
 MIT. See `LICENSE`.

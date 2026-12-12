@@ -1,0 +1,38 @@
+name: A lesson from my film
+description: Something you learned making your film that the kitchen should know.
+title: "[lesson] "
+labels: ["lesson"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Film type
+      options:
+        - Remake
+        - Original
+        - Prompt battle
+    validations:
+      required: true
+  - type: input
+    id: step
+    attributes:
+      label: Which step does it belong to?
+      placeholder: "e.g. 3.4 Clips"
+  - type: textarea
+    id: lesson
+    attributes:
+      label: The lesson, in one or two lines
+      placeholder: "e.g. Check fast actions at 4 frames a second. A 1 frame/s check missed one."
+    validations:
+      required: true
+  - type: input
+    id: cost
+    attributes:
+      label: What it cost you (credits or time), if you know
+  - type: input
+    id: link
+    attributes:
+      label: Link to your film (optional)
+  - type: markdown
+    attributes:
+      value: "Only share faces and names of people who said OK. Leave out your email, balance and keys."
