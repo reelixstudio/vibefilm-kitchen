@@ -1,0 +1,7 @@
+my-films/*
+!my-films/.gitkeep
+.DS_Store
+# Danney's working files, never public
+ONE-PAGE.md
+_design/
+_private/
