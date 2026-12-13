@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- **Walkthrough video** (49 s) at the top of the README: one film from start to finish, with the step tracker and where the prices show up. File: `media/walkthrough.mp4`.
+
 ## v1.1 (2026-12-12)
 - **SETUP.md:** install and connect steps for Claude, Claude Code, ChatGPT and Codex, taken from Higgsfield's own help pages. Each app says whether it has been checked on a real connect.
 - **README:** a "Your first 10 minutes" section near the top.

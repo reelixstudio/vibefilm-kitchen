@@ -6,6 +6,10 @@ The kitchen is a set of folders an AI reads to guide you. It asks you one questi
 
 It comes from five films made live at **VibeFilm**, a weekly Saturday session run by Danney Trieu: three remakes of reels, one prompt battle, and one original animated film. Every rule in here cost credits to learn.
 
+[![Watch the 49-second walkthrough](media/walkthrough-poster.jpg)](media/walkthrough.mp4)
+
+*How it works in 49 seconds: one film, from the reel you love to the lesson you leave for the next person. Click to watch.*
+
 ## Your first 10 minutes
 1. **Get the kitchen** (2 min):
    ```bash
@@ -60,6 +64,7 @@ Step 00 suggests signing up for Higgsfield through **Danney's referral link** (`
 | `_templates/project/` | your film's progress file and look-back |
 | `skill/vibefilm/` | the `/vibefilm` command |
 | `examples/` | the five films as worked examples: one folder each, with the recipe, the look-back, the prompts and a few final images |
+| `media/` | the walkthrough video and its poster |
 | `my-films/` | your films (made for you; not shared) |
 
 ## Good to know
