@@ -5,7 +5,7 @@ The cheap decisions that cost the most to change later. 2.1–2.3 are free; 2.4�
 ## Inputs
 - `STATE.md` (kind, budget, plan, take/leave or message).
 - `01_gather/output/` (shot table or facts).
-- `_shared/spend.md` and the picture rows of `_shared/models.md`.
+- `_shared/spend.md` and the picture rows of your platform file (`_shared/platforms/<platform>.md`, or **Prices seen** in `STATE.md`).
 
 ## Process
 
@@ -32,12 +32,12 @@ Prompt battle: the script **is** the prompt, written shot by shot, with each jud
 
 ### 2.3 Shot list · free
 Per shot: size, angle, camera move, length (4–6 s), what it hands to the next shot. A list item in 2+ shots (a person, place or prop) is flagged: it needs a sheet.
-Redo the plan with the real shot count: "N shots × about N credits = N, plus pictures N, spare N. You have N." Use the right price row in `models.md` (children on screen, dialogue and 1080p all cost more).
+Redo the plan with the real shot count: "N shots × about N credits = N, plus pictures N, spare N. You have N." Use the right video row in your platform file (children on screen, dialogue and 1080p all cost more). With no platform file, use the kinds in `_shared/models.md` and say the numbers are fixed at the first real price.
 **Q: Shot list OK?** 1. Yes, and the plan fits (Recommended) · 2. Cut shots to fit · 3. Change a shot
 **Done when:** `02_build/output/shot-list.md` is approved and the plan in `STATE.md` is updated.
 
 ### 2.4 Look test · paid, small · sit-down 2
-The same simple scene in 3 versions of the direction from 2.1 (for example three kinds of 2D), one image with numbered panels. Quote first (`spend.md`).
+The same simple scene in 3 versions of the direction from 2.1 (for example three kinds of 2D), one image with numbered panels, made with your image model. Quote first (`spend.md`).
 **Q: Which look?** 1 · 2 · 3 · none, try again (new quote)
 **Done when:** one look is picked and saved.
 

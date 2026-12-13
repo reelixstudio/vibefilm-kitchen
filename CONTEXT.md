@@ -13,13 +13,14 @@ The front door for the AI. Read this, then open **only** the file for the step y
 |---|---|---|---|
 | 00 Start | `00_start/CONTEXT.md` | `_shared/spend.md` (budget part) · after 0.2: `_shared/kinds/<kind>.md` | every other step |
 | 01 Gather | `01_gather/CONTEXT.md` | `_shared/kinds/<kind>.md` | `examples/` unless stuck |
-| 02 Build | `02_build/CONTEXT.md` | `_shared/spend.md`, `_shared/models.md` (image rows) | video rows of models.md |
-| 03 Shoot | `03_shoot/CONTEXT.md` | `_shared/spend.md`, `_shared/models.md` | 01, 02 cards (read their output files instead) |
-| 04 Edit | `04_edit/CONTEXT.md` | — | models.md |
+| 02 Build | `02_build/CONTEXT.md` | `_shared/spend.md`, your platform file (picture rows) | video rows |
+| 03 Shoot | `03_shoot/CONTEXT.md` | `_shared/spend.md`, your platform file, `_shared/models.md` | 01, 02 cards (read their output files instead) |
+| 04 Edit | `04_edit/CONTEXT.md` | — | platform and model files |
 | 05 Publish | `05_publish/CONTEXT.md` | `_templates/project/LOOK-BACK.md` | everything else |
 | Stuck or curious | `examples/README.md` | — | — |
 
 `<kind>` is the film type saved in `STATE.md`: `remake`, `prompt-battle` or `original`.
+"Your platform file" is `_shared/platforms/<platform>.md`, named in `STATE.md`. With `Platform file: none`, prices come from **Prices seen** in `STATE.md` and the kind of model from `_shared/models.md`.
 
 ## How every step works
 - One checkpoint at a time. Ask its questions as multiple choice, recommended answer first, plus "something else".

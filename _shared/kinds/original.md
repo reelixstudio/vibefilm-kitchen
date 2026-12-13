@@ -11,7 +11,7 @@ Your own story, with no reel to copy. Example: [05 · One bowl apart](../../exam
 ## Checklist (copy into the film's STATE.md)
 ```
 SIT-DOWN 1 · DESIGN (free)
-- [ ] 0.1 Account + connect
+- [ ] 0.1 Your tool + connect
 - [ ] 0.2 Film type
 - [ ] 0.3 Budget
 - [ ] 1.3 Facts sheet          (real event only)

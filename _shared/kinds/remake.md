@@ -11,7 +11,7 @@ You found a reel you love and want your own version of it. Examples: [01 · Slei
 ## Checklist (copy into the film's STATE.md)
 ```
 SIT-DOWN 1 · DESIGN (free)
-- [ ] 0.1 Account + connect
+- [ ] 0.1 Your tool + connect
 - [ ] 0.2 Film type
 - [ ] 0.3 Budget
 - [ ] 1.1 Watch the reel

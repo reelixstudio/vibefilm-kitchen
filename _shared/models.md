@@ -1,32 +1,33 @@
-# Models and prices
+# Models: what each job needs
 
-**Prices as of 2026-12-12, Higgsfield credits.** They change. Always check the live price before quoting; this table is for planning only.
+Real model names and prices live in your platform file: `_shared/platforms/<platform>.md` (named in `STATE.md`). This page says what **kind** of model each job needs, so it works on any platform. With no platform file, tell the learner this kind and let them pick the model on their own screen.
 
 ## Pictures
-| Job | Good default | About |
-|---|---|---|
-| Option sheet, start frame | Nano Banana (newest) at 2k | 0.75–1.5 cr |
-| Start frame, realistic | Seedream (newest) | 1–1.5 cr |
-| Real person's face, kept close | Kling Image | about 2 cr |
-| Character, place or prop sheet (one 16:9 image, 3 panels) | any of the above | about 2 cr |
-| Storyboard (many panels in one image) | Nano Banana at 4k | about 2 cr |
+| Job | What to look for |
+|---|---|
+| Option sheet, look test (2.4), start frame | an image model that takes 1–3 reference images, 2k |
+| Start frame, realistic | a photoreal image model with reference images |
+| Real person's face, kept close | the model your platform says keeps likeness best; attach their face sheet |
+| Character, place or prop sheet | any of the above, one 16:9 image with 3 panels |
+| Storyboard | an image model that can draw many panels in one image, 4k if it has it |
 
 ## Video (per clip)
-| Job | Good default | About |
-|---|---|---|
-| Cheap draft, 5 s | Happy Wan 480p / 720p | 5 / 10 cr |
-| Fast and good, 5 s | Kling Flash | about 7.5 cr |
-| 1080p, 4–5 s | MAGI-2 | 10–12.5 cr |
-| Story with dialogue, 4–5 s draft | Seedance 480p | 12–15 cr |
-| Same at 720p | Seedance 720p | 28–35 cr |
-| Children on screen | Kling (some models refuse kids) | about 19 cr |
+| Job | What to look for |
+|---|---|
+| Cheap draft | the lowest resolution and cheapest model, 5 s |
+| Fast and good | a fast mid-price model, 5 s, 720p |
+| Final look | 1080p, 4–5 s, starts from an image |
+| Story with dialogue | a model that does speech and lip-sync |
+| Children on screen | a model that allows them (some refuse) |
+
+Every clip model must start from an image (image-to-video). Check that before planning.
 
 ## Finish and sound
-| Job | Default | About |
+| Job | Default | Cost |
 |---|---|---|
-| Re-film the final cut sharper | MAGI-2 re-film | about 2.5 cr per second |
+| Sharper final cut | your platform's re-film or upscale, if it has one | see platform file |
 | Grade, grain, cut, captions | free tools (any editor, ffmpeg) | 0 |
-| Music | a music tool, instrumental | 0 Higgsfield credits |
+| Music | a music tool, instrumental | outside the budget unless it uses the same credits |
 
 ## Notes from the five films
 - Test the hardest shot on 2–3 models once. The cheapest that passes wins.

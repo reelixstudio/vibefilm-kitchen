@@ -1,6 +1,6 @@
 ---
 name: vibefilm
-description: VibeFilm Kitchen, a guided build of a short AI film one checkpoint at a time (remake, original film or prompt battle). It asks multiple-choice questions, quotes credits before every paid step, saves progress and resumes. Use for /vibefilm, "start a VibeFilm", "continue my film", "next step".
+description: VibeFilm Kitchen, a guided build of a short AI film one checkpoint at a time (remake, original film or prompt battle) on Higgsfield or another tool. It asks multiple-choice questions, quotes credits before every paid step, saves progress and resumes. Use for /vibefilm, "start a VibeFilm", "continue my film", "next step".
 ---
 
 # /vibefilm
@@ -32,7 +32,7 @@ In `STATE.md`, the **first unticked checkpoint** is where you are. Trust the fil
 5. Say what's next in one line, then ask the next question or stop.
 
 ## 4. Paid checkpoints: never skip
-Before anything that costs credits, follow `_shared/spend.md`: show what, model, settings, price, credits left → wait for a clear **yes**. One yes covers one quote. No automatic re-rolls. Never buy credits, upgrade a plan or move money.
+Before anything that costs credits, follow `_shared/spend.md`: show what, model, settings, price, credits left → wait for a clear **yes**. Model names and prices come from the learner's platform file (`_shared/platforms/<platform>.md`), a live tool, or what the learner reads off their screen. Never guess them. One yes covers one quote. No automatic re-rolls. Never buy credits, upgrade a plan or move money.
 
 Before the first video clip, run checkpoint 3.2 (credits check), even if the learner says "just go".
 
@@ -40,7 +40,11 @@ Before the first video clip, run checkpoint 3.2 (credits check), even if the lea
 - **STOP 1** sheets · **STOP 2** start frames · **STOP 3** each batch of clips: wait for the learner's OK.
 - Posting or submitting: only on a yes to the exact post.
 - A step with sources or real people: follow the kind file's checks (facts, likeness OK).
-- **No Higgsfield tools in this app (by-hand mode).** Say so once and write `Mode: by hand` in `STATE.md`. For each paid step, quote from `_shared/models.md`, then give the exact prompt, model and settings to run on higgsfield.ai. The learner checks the price on screen before pressing Generate, then tells you the result and the credits it took.
+- **Mode** (set at 0.1, saved in `STATE.md`):
+  - `with tools`: a generation tool for their platform answers here. Check the live price, quote, wait for yes, make it.
+  - `by hand · platform file`: quote from the platform file, give the exact prompt, model and settings. The learner checks the price on screen, says yes, presses Generate, then tells you the result and what it cost.
+  - `by hand · no file`: give the prompt and the kind of model (`_shared/models.md`). The learner reads the model name and price off their screen and tells you **before** pressing Generate; record it under **Prices seen**, do the budget line, then wait for their yes.
+- **Sign-in safety.** Only ever point to a platform's official connector or sign-in page. Never ask for a password, code, API key or token in the chat or in a file, and tell the learner not to paste one. They sign in themselves.
 
 ## 6. When the film is done
 All boxes ticked → run 5.2 (look-back). Offer to turn the one lesson into a GitHub issue for the kitchen (see `CONTRIBUTING.md`).

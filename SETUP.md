@@ -1,6 +1,8 @@
 # Set up: install and connect
 
-You need two things: the kitchen on your computer, and Higgsfield connected to your AI app. The connect steps below follow Higgsfield's own help pages (read 2026-12-12). If a screen looks different, Higgsfield's page wins:
+You need two things: the kitchen on your computer, and your image and video tool. This page covers **Higgsfield**, the tested path. On another tool you don't need a connector: be signed in on its site, and at step 0.1 the kitchen switches to by-hand mode ([platforms](_shared/platforms/)). Never paste an API key, token or password into the chat.
+
+For Higgsfield, connect it to your AI app. The connect steps below follow Higgsfield's own help pages (read 2026-12-12). If a screen looks different, Higgsfield's page wins:
 - Help center: https://higgsfield.ai/creator-hub/help-center/integrations/how-do-i-connect-higgsfield-to-ai-agent
 - Connector page: https://higgsfield.ai/mcp
 

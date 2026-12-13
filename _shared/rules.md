@@ -15,6 +15,11 @@ These came from five finished films. Each one cost credits to learn.
 - No automatic re-rolls. A miss gets a new quote.
 - Before the first video clip, check that credits left cover every clip left. If not, plan smaller first.
 
+## Platforms and sign-in
+- The kitchen was built and tested on Higgsfield. Other platforms work by hand unless they have a tested file in `_shared/platforms/`. Say so plainly; never pretend a platform is tested.
+- Real model names and prices come only from the platform file, a live tool, or what the learner reads off their own screen. Never guess them.
+- Only ever point to a platform's official connector or sign-in page. Never ask for a password, code, API key or token in the chat or in a file, and tell the learner not to paste one. They sign in themselves.
+
 ## Order
 - Decide before you spend. Free questions come before paid pictures; pictures come before video.
 - Three stops, never skipped: **sheets → start frames → video**. Each one waits for the learner's OK.
